@@ -1,0 +1,121 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "name": "Ali Khan",
+      "email": "ali.khan@company.com",
+      "position": "HR Executive",
+      "department": "HR",
+      "salary": 70000,
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Sara Ahmed",
+      "email": "sara.ahmed@company.com",
+      "position": "Accountant",
+      "department": "Finance",
+      "salary": 140000,
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Usman Raza",
+      "email": "usman.raza@company.com",
+      "position": "Content Strategist",
+      "department": "Marketing",
+      "salary": 60000,
+      "status": "Active"
+    },
+    {
+      "id": 4,
+      "name": "Ayesha Malik",
+      "email": "ayesha.malik@company.com",
+      "position": "Sales Manager",
+      "department": "Sales",
+      "salary": 90000,
+      "status": "Inactive"
+    },
+    {
+      "id": 5,
+      "name": "Hamza Tariq",
+      "email": "hamza.tariq@company.com",
+      "position": "Software Developer",
+      "department": "Engineering",
+      "salary": 65000,
+      "status": "Active"
+    },
+    {
+      "id": 6,
+      "name": "Fatima Noor",
+      "email": "fatima.noor@company.com",
+      "position": "HR Executive",
+      "department": "HR",
+      "salary": 125000,
+      "status": "Active"
+    },
+    {
+      "id": 7,
+      "name": "Bilal Hussain",
+      "email": "bilal.hussain@company.com",
+      "position": "Accountant",
+      "department": "Finance",
+      "salary": 120000,
+      "status": "Active"
+    },
+    {
+      "id": 8,
+      "name": "Zainab Iqbal",
+      "email": "zainab.iqbal@company.com",
+      "position": "Content Strategist",
+      "department": "Marketing",
+      "salary": 125000,
+      "status": "Inactive"
+    },
+    {
+      "id": 9,
+      "name": "Omar Farooq",
+      "email": "omar.farooq@company.com",
+      "position": "Sales Manager",
+      "department": "Sales",
+      "salary": 110000,
+      "status": "Active"
+    },
+    {
+      "id": 10,
+      "name": "Hina Shah",
+      "email": "hina.shah@company.com",
+      "position": "Software Developer",
+      "department": "Engineering",
+      "salary": 80000,
+      "status": "Active"
+    },
+    {
+      "id": 11,
+      "name": "Daniyal Aslam",
+      "email": "daniyal.aslam@company.com",
+      "position": "HR Executive",
+      "department": "HR",
+      "salary": 65000,
+      "status": "Active"
+    },
+    {
+      "id": 12,
+      "name": "Maryam Butt",
+      "email": "maryam.butt@company.com",
+      "position": "Accountant",
+      "department": "Finance",
+      "salary": 125000,
+      "status": "Active"
+    },
+    {
+      "name": "Hira Fatima",
+      "email": "hirafatima@company.com",
+      "position": "HR",
+      "department": "HR",
+      "salary": 50000,
+      "status": "Inactive",
+      "id": 13
+    }
+  ]
+}
